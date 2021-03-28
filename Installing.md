@@ -1,5 +1,3 @@
-# Installing
-
 First, you want to download **_and extract_** the zip with all the text files anywhere onto your computer:
 
 ![](https://cdn.discordapp.com/attachments/825524495992750125/825524528624959488/Screenshot_2021-03-27_171815.png)
