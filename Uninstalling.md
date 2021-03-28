@@ -1,5 +1,3 @@
-# Uninstalling
-
 Once again, go to Risk of Rain 2 properties on steam
 
 ![](https://media.discordapp.net/attachments/825524495992750125/825527929269518346/unknown.png)
