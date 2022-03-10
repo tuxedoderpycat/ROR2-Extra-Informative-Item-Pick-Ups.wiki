@@ -8,7 +8,7 @@ Next, go to Risk of Rain 2 properties on steam:
 
 Click 'Local Files' on the left, and then click 'Browse':
 
-![](https://media.discordapp.net/attachments/951410172948000820/951410234600083486/Screenshot_2022-03-10_012153.png)
+![](https://media.discordapp.net/attachments/951410172948000820/951411971872399400/unknown.png)
 
 Then go to 'Risk of Rain 2_Data' (I have some modded folders in the screenshot, don't worry if you don't see them on your end):
 
