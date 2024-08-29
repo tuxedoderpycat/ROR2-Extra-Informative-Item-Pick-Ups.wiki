@@ -1,4 +1,4 @@
-First, you want to download **_and extract_** the zip with all the text files anywhere onto your computer:
+First, you want to download "output.json" anywhere onto your computer:
 
 ![](https://media.discordapp.net/attachments/951410172948000820/951410233928998942/Screenshot_2022-03-10_012056.png)
 
