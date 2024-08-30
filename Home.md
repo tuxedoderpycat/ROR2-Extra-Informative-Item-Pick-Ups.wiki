@@ -1,6 +1,6 @@
 # Installing
 
-### First, you want to download the custom [output.json](https://github.com/tuxedoderpycat/TEXT-MOD-More-Informative-Item-Pick-Ups/releases/download/Release/output.json) anywhere onto your computer:
+### First, you want to download the custom [output.json](https://github.com/tuxedoderpycat/ROR2-Extra-Informative-Item-Pick-Ups/releases/download/Release/output.json) anywhere onto your computer:
 
 ### Next, go to Risk of Rain 2 properties on steam:
 
