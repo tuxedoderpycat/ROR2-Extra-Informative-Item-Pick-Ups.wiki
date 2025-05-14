@@ -6,7 +6,7 @@
 
 ![](https://i.imgur.com/AxszjpM.png)
 
-### Click 'Install Files' on the left, and then click 'Browse':
+### Click 'Installed Files' on the left, and then click 'Browse':
 
 ![](https://i.imgur.com/zBdsRcJ.png)
 
