@@ -47,9 +47,9 @@
 
 # Uninstalling
 
-## Before doing this, please note! Doing this will delete all modded files within your Risk of Rain 2 folder. If you have modded the game, back up the modded folders before verifying integrity!
+### Before continuing, please note: Doing this will delete all modded files within your Risk of Rain 2 folder. If you have modded the game, back up the modded folders before verifying integrity!
 
-### Once again, go to Risk of Rain 2 properties on steam
+### Once you have done so, go to Risk of Rain 2 properties on steam
 
 ![](https://i.imgur.com/AxszjpM.png)
 
