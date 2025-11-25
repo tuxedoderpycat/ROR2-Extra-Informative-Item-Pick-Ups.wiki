@@ -2,6 +2,8 @@
 
 ### First, you want to download the custom [output.json](https://github.com/tuxedoderpycat/ROR2-Extra-Informative-Item-Pick-Ups/releases/download/v1.3.8%23506/output.json) anywhere onto your computer:
 
+### NOTE: For some reason, the Alloyed Collective DLC in specific was broken off into its own text file. The base game, Sotv and Sots data is  still located within output.json, but Alloyed Collective data is located within DLC3.json. If you own Alloyed Collective, make sure you are downloading the provided DLC3.json file as well and follow the same steps as with output.json.
+
 ### Next, go to Risk of Rain 2 properties on steam:
 
 ![](https://i.imgur.com/AxszjpM.png)
